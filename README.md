@@ -4,6 +4,15 @@
 
 **Budman** is a full-stack personal finance manager with a modern React frontend and a robust Spring Boot backend. It helps users track income & expenses, visualize finances with charts, receive daily email reminders, upload profile images to Cloudinary, and export/share transaction history.
 
+----
+
+## 📸 Screenshots
+
+![Dashboard](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20213654.png)
+![Add Transaction](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214033.png)
+![Analytics Charts](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214400.png)
+![Filters](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214436.png)
+
 ---
 
 ## ✨ Key Features
@@ -62,16 +71,6 @@
 ## 🎥 Video Demonstration
 
 👉 [Watch the YouTube Demo](https://youtube.com/your-demo-link)
-
----
-
-## 📸 Screenshots
-
-![Dashboard](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20213654.png)
-![Add Transaction](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214033.png)
-![Analytics Charts](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214400.png)
-![Filters](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214436.png)
-
 
 ---
 
