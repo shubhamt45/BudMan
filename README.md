@@ -70,6 +70,8 @@
 ![Dashboard](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20213654.png)
 ![Add Transaction](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214033.png)
 ![Analytics Charts](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214400.png)
+![Filters](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20214436.png)
+
 
 ---
 
