@@ -1,4 +1,4 @@
-# Budman – Smart Income & Expense Manager
+# Budman – Personal Money Manager WebApp
 
 
 **Budman** is a full-stack personal finance manager with a modern React frontend and a robust Spring Boot backend. It helps users track income & expenses, visualize finances with charts, receive daily email reminders, upload profile images to Cloudinary, and export/share transaction history.
@@ -6,7 +6,7 @@
 ----
 ## 🎥 Video Demonstration
 
-👉 [Watch the YouTube Demo](https://www.youtube.com/watch?v=SFqGOi_HYXI)
+👉 [Watch the Video Demo here](https://www.youtube.com/watch?v=SFqGOi_HYXI)
 
 ---
 ## 📸 Screenshots
