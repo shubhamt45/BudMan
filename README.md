@@ -1,11 +1,14 @@
 # Budman – Smart Income & Expense Manager
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Demo Video](https://img.shields.io/badge/YouTube-Demo-red?logo=youtube)](https://youtube.com/your-demo-link)
 
 **Budman** is a full-stack personal finance manager with a modern React frontend and a robust Spring Boot backend. It helps users track income & expenses, visualize finances with charts, receive daily email reminders, upload profile images to Cloudinary, and export/share transaction history.
 
 ----
+## 🎥 Video Demonstration
 
+👉 [Watch the YouTube Demo](https://www.youtube.com/watch?v=SFqGOi_HYXI)
+
+---
 ## 📸 Screenshots
 
 ![Dashboard](https://github.com/shubhamt45/BudMan/blob/main/Screenshot%202025-09-22%20213654.png)
@@ -68,11 +71,6 @@
 
 ---
 
-## 🎥 Video Demonstration
-
-👉 [Watch the YouTube Demo](https://youtube.com/your-demo-link)
-
----
 
 ## 🚀 Getting Started
 
